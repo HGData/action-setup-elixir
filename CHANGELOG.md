@@ -1,3 +1,10 @@
+## [1.0.7](https://github.com/HGData/action-setup-elixir/compare/v1.0.6...v1.0.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **build:** DVO-5728 use repo.oban.pro for the Oban Pro hex repo (#9) ([fa74007](https://github.com/HGData/action-setup-elixir/commit/fa740075e243876b5ad1d45afa7c09fa6e34fbd2)), closes [#9](https://github.com/HGData/action-setup-elixir/issues/9)
+
 ## [1.0.6](https://github.com/HGData/action-setup-elixir/compare/v1.0.5...v1.0.6) (2026-02-20)
 
 
