@@ -102,7 +102,7 @@ runs:
 
   - name: Add Oban Pro Hex Repo
     run: |
-      mix hex.repo add oban https://getoban.pro/repo \
+      mix hex.repo add oban https://repo.oban.pro \
       --fetch-public-key ${{ inputs.oban-key-fingerprint }} \
       --auth-key ${{ inputs.oban-license-key }}
     shell: bash
